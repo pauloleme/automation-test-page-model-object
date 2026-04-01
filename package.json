@@ -1,0 +1,22 @@
+{
+  "name": "automation-test-page-model-object",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pauloleme/automation-test-page-model-object.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pauloleme/automation-test-page-model-object/issues"
+  },
+  "homepage": "https://github.com/pauloleme/automation-test-page-model-object#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.59.0",
+    "@types/node": "^25.5.0"
+  }
+}
